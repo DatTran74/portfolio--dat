@@ -140,7 +140,7 @@
 }
 
 @utility star{
-    @apply absolute rounded-full bg-white;
+    @apply absolute rounded-full bg-foreground dark:bg-white;
     box-shadow: 0 0 10px 2px rgba(225, 225, 255, 0.4);
 }
 
